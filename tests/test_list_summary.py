@@ -440,7 +440,7 @@ class ListSummaryRegression(_Built):
     WITH_DATA = True
     DATES = ("2026-10-13", "2026-10-16", "2026-10-17", "2026-10-18")
     # 首页只列最新 20 篇：已移出首页（仍在栏目索引）的日期，每新增一期顺延一天。
-    HOME_DROPPED_DATES = ("2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16")
+    HOME_DROPPED_DATES = ("2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17")
     # #137：这 14 条列表摘要去掉套话，是导语首句的子串；其余各期仍与导语首句逐字相同。
     PREFIX_STRIPPED = {
         "/%sposts/daily/2026-10-%02d/" % (lang, day)
@@ -546,6 +546,7 @@ class ListSummaryRegression(_Built):
         '/posts/daily/2026-12-04/': '三篇预印本分别检查推理服务中变慢的请求、多期预测的需求总量，以及地下水热输运模型扩大范围后的表现。',
         '/posts/daily/2026-12-05/': '三篇预印本分别考察结构计算书中的位移复算、机器人任务的失败预警，以及扩散模型生成时的特征缓存。',
         '/posts/daily/2026-12-06/': '三篇预印本分别考察语言模型如何边核对边起草、视频模型能少看哪些画面区域，以及何时请更强的模型介入。',
+        '/posts/daily/2026-12-07/': '三篇预印本分别检验模型有没有满足全部指令、能否交出通过独立检验的机械设计，以及任务做成后推理记录是否仍可信。',
         '/en/posts/daily/2026-11-21/': 'Three research leads in this issue examine how much history customer forecasts can use, which sources news searches return, and how to estimate part distortion in metal additive manufacturing.',
         '/en/posts/daily/2026-11-22/': 'Three research leads in this issue examine where robot actions fail, how language models turn internal information into answers, and how to check outputs from ocean engineering simulations.',
         '/en/posts/daily/2026-11-23/': 'Three research leads examine how model serving can free GPU memory, how fibre calibration can use a few real measurements, and how simulated home energy savings hold up in practice.',
@@ -562,6 +563,7 @@ class ListSummaryRegression(_Built):
         '/en/posts/daily/2026-12-04/': 'Three preprints examine requests that slow down in model serving, cumulative demand in multi-period forecasts, and groundwater heat-transport models tested on larger domains.',
         '/en/posts/daily/2026-12-05/': 'Three preprints examine displacement recalculation in structural reports, early warnings of robot task failure, and feature caching in diffusion models.',
         '/en/posts/daily/2026-12-06/': 'Three preprints examine how language models can draft while checking, which image regions video models can skip, and when to call in a stronger model.',
+        '/en/posts/daily/2026-12-07/': 'Three preprints test whether models meet every instruction constraint, submit mechanical designs that pass independent checks, and produce trustworthy reasoning records even when tasks succeed.',
     }
 
     def lede(self, path):
