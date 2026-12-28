@@ -440,7 +440,7 @@ class ListSummaryRegression(_Built):
     WITH_DATA = True
     DATES = ("2026-10-13", "2026-10-16", "2026-10-17", "2026-10-18")
     # 首页只列最新 20 篇：已移出首页（仍在栏目索引）的日期，每新增一期顺延一天。
-    HOME_DROPPED_DATES = ("2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30")
+    HOME_DROPPED_DATES = ("2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01")
     # #137：这 14 条列表摘要去掉套话，是导语首句的子串；其余各期仍与导语首句逐字相同。
     PREFIX_STRIPPED = {
         "/%sposts/daily/2026-10-%02d/" % (lang, day)
@@ -560,6 +560,7 @@ class ListSummaryRegression(_Built):
         '/posts/daily/2026-12-26/': '三篇预印本考察机器人何时该清除旧对话、删掉城市名后还能推断出什么，以及搜索前后何时该追问。',
         '/posts/daily/2026-12-27/': '三篇预印本检验智能体能否保留游戏旧功能、跟上研究方向的变化，以及把改进用到未见过的任务上。',
         '/posts/daily/2026-12-28/': '三篇预印本分别检查模型读题、给答案打分和分配人工复核机会时的盲点。',
+        '/posts/daily/2026-12-29/': '三篇预印本探讨怎样保留场景改动、圈出视频片段，以及核对生成视频的缺陷。',
         '/en/posts/daily/2026-11-21/': 'Three research leads in this issue examine how much history customer forecasts can use, which sources news searches return, and how to estimate part distortion in metal additive manufacturing.',
         '/en/posts/daily/2026-11-22/': 'Three research leads in this issue examine where robot actions fail, how language models turn internal information into answers, and how to check outputs from ocean engineering simulations.',
         '/en/posts/daily/2026-11-23/': 'Three research leads examine how model serving can free GPU memory, how fibre calibration can use a few real measurements, and how simulated home energy savings hold up in practice.',
@@ -590,6 +591,7 @@ class ListSummaryRegression(_Built):
         '/en/posts/daily/2026-12-26/': 'Three preprints examine when robots should clear past dialogue, what can be inferred after deleting a city name, and when to ask for clarification during search.',
         '/en/posts/daily/2026-12-27/': 'Three preprints test whether agents preserve game features, adapt to changes in research questions, and transfer improvements to unseen tasks.',
         '/en/posts/daily/2026-12-28/': 'Three preprints examine how models read tasks, judge answers and select cases for human review.',
+        '/en/posts/daily/2026-12-29/': 'Three preprints explore how to preserve scene edits, locate events in video and verify defects in generated clips.',
     }
 
     def lede(self, path):
